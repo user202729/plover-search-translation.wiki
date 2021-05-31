@@ -42,9 +42,9 @@ Of course it must be valid JSON.
 Then you can use it...
 
 * Press Alt+(P, A, E, D, O, C, B) to select the corresponding field, like in a typical window.
-* Press Alt+(0-9) to select a row in the table.
+* (Optional) Press Alt+(0-9) to select a row in the table. If there's no currently highlighted row, the first row is selected.
+* Alternatively, typing a brief in the dictionary will automatically choose that brief and close the window.
 * Type something (such as `alpha`) to filter in the list of entries. At most 20 entries will be displayed.
 * Choose "Pick" to select the entry.
 * Choose "Edit" will **remove** the entry from the dictionary and move it to the edit fields. Edit the fields then press "Add".
-* If there's no currently highlighted row, the first row is selected.
 * The dictionary can be edited in an external editor as well. Reload the dictionary in Plover with Ctrl+R / [Refresh] button.
