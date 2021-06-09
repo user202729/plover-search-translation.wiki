@@ -1,9 +1,12 @@
-### Installation
+## Installation
 
 * Install Plover.
 * Install this plugin from pip. `pip install plover-search-translation`
 
-### Usage
+## Usage
+
+### Create a dictionary
+
 
 * Go to Plover configuration, enable the extension plugin.
 * Create a new `.jst` dictionary. It will have the content:
@@ -37,14 +40,21 @@ Currently `accept_stroke` is not supported.
 
 Of course it must be valid JSON.
 
-* Stroke the `search_stroke` defined above to open a dialog.
+### Pick an entry from the dictionary
+
+* Stroke the `search_stroke` defined above to open a dialog. It should look like this.
+
+![Dialog](https://user-images.githubusercontent.com/25191436/121276986-e2a7ed00-c8f9-11eb-94cf-cb1e3906ab45.png)
 
 Then you can use it...
 
-* Press Alt+(P, A, E, D, O, C, B) to select the corresponding field, like in a typical window.
-* (Optional) Press Alt+(0-9) to select a row in the table. If there's no currently highlighted row, the first row is selected.
-* Alternatively, typing a brief in the dictionary will automatically choose that brief and close the window.
 * Type something (such as `alpha`) to filter in the list of entries. At most 20 entries will be displayed.
 * Choose "Pick" to select the entry.
-* Choose "Edit" will **remove** the entry from the dictionary and move it to the edit fields. Edit the fields then press "Add".
+* Press Alt+(P, A, E, D, O, C, B) to select the corresponding field/press the corresponding button, like in a typical window.
+* (Optional) Press Alt+(0-9) to select a row in the table. If there's no currently highlighted row, the first row is selected.
+* Alternatively, typing (stroking) a brief in the dictionary (not necessarily visible on the window) will automatically choose that entry and close the window.
+
+   As a side effect, it means that you cannot use an entry to filter the description.
+
+* Choose "Edit" will **remove** the entry from the dictionary (modifies the dictionary immediately! Do not close the window) and move it to the edit fields. Edit the fields then press "Add".
 * The dictionary can be edited in an external editor as well. Reload the dictionary in Plover with Ctrl+R / [Refresh] button.
