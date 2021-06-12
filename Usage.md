@@ -58,3 +58,5 @@ Then you can use it...
 
 * Choose "Edit" will **remove** the entry from the dictionary (modifies the dictionary immediately! Do not close the window) and move it to the edit fields. Edit the fields then press "Add".
 * The dictionary can be edited in an external editor as well. Reload the dictionary in Plover with Ctrl+R / [Refresh] button.
+
+   `{plover:set_config}` works too. (see https://github.com/openstenoproject/plover/discussions/1340)
