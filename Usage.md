@@ -15,6 +15,7 @@
 {
 "search_stroke": "",
 "accept_stroke": "",
+"pick_on_write": false,
 "entries": [
 ]
 }
@@ -52,7 +53,7 @@ Then you can use it...
 * Choose "Pick" to select the entry.
 * Press Alt+(P, A, E, D, O, C, B) to select the corresponding field/press the corresponding button, like in a typical window.
 * (Optional) Press Alt+(0-9) to select a row in the table. If there's no currently highlighted row, the first row is selected.
-* Alternatively, typing (stroking) a brief in the dictionary (not necessarily visible on the window) will automatically choose that entry and close the window.
+* Alternatively, **if `pick_on_write` is `true`** (defaults to `false`), typing (stroking) a brief in the *current* dictionary (not necessarily visible on the window) will automatically choose that entry and close the window.
 
    As a side effect, it means that you cannot use an entry to filter the description.
 
