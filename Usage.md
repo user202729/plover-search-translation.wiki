@@ -21,6 +21,8 @@
 }
 ```
 
+* Alternatively, choose an existing JSON dictionary in Plover, right click, then select "Save dictionaries as... ⟶ Create a copy of each dictionary" to convert JSON dictionary to JST (you need a new Plover version to do this)
+
 * Open it in a text editor, and manually edit the `search_stroke` line to (for example) (**must be 1 stroke!**)
 
 ```json
