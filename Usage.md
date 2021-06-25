@@ -11,10 +11,11 @@
 
 ### Create a dictionary
 
-* Create a new `.jst` dictionary. It will have the content:
+* Create a new `.jst` dictionary. It will have the content ([about dictionary versions](#about-dictionary-versions)):
 
    ```json
    {
+   "version": 1,
    "search_stroke": "",
    "accept_stroke": "",
    "pick_on_write": false,
@@ -69,3 +70,10 @@ Then you can use it...
 * The dictionary can be edited in an external editor as well. Reload the dictionary in Plover with Ctrl+R / [Refresh] button.
 
    `{plover:set_config}` works too. (see https://github.com/openstenoproject/plover/discussions/1340)
+
+
+### About dictionary versions
+
+* Dictionary files are always forward-compatible. (which means that dictionaries from older versions can always be used in newer versions)
+* However, the same dictionary version may not be usable with older plugin version.
+* When dictionaries are saved, they're always updated to the newest version.
