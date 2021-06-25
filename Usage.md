@@ -5,23 +5,26 @@
 
 ## Usage
 
+### Enable the plugin
+
+* It's required to go to Plover configuration, enable the extension plugin.
+
 ### Create a dictionary
 
-
-* Go to Plover configuration, enable the extension plugin.
 * Create a new `.jst` dictionary. It will have the content:
 
-```json
-{
-"search_stroke": "",
-"accept_stroke": "",
-"pick_on_write": false,
-"entries": [
-]
-}
-```
-
-* Alternatively, choose an existing JSON dictionary in Plover, right click, then select "Save dictionaries as... ⟶ Create a copy of each dictionary" to convert JSON dictionary to JST (you need a new Plover version to do this)
+   ```json
+   {
+   "search_stroke": "",
+   "accept_stroke": "",
+   "pick_on_write": false,
+   "entries": [
+   ]
+   }
+   ```
+   
+   * Alternatively, choose an existing JSON dictionary in Plover, right click, then select "Save dictionaries as... ⟶ Create a copy of each dictionary" to convert JSON dictionary to JST (you need a new Plover version to do this)
+   * Some dictionaries can also be found at [Dictionaries wiki page](https://github.com/user202729/plover-search-translation/wiki/Dictionaries).
 
 * Open it in a text editor, and manually edit the `search_stroke` line to (for example) (**must be 1 stroke!**)
 
