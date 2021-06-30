@@ -74,6 +74,6 @@ Then you can use it...
 
 ### About dictionary versions
 
-* Dictionary files are always forward-compatible. (which means that dictionaries from older versions can always be used in newer versions)
+* Dictionary files are always forward-compatible. (which means that dictionaries from older plugin versions can always be used in newer plugin versions)
 * However, the same dictionary version may not be usable with older plugin version.
 * When dictionaries are saved, they're always updated to the newest version.
