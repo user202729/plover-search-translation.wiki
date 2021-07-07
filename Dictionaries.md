@@ -40,6 +40,7 @@ Some example dictionaries.
 ["{^~|)}", ")   right parenthesis", ["PR*EPB"]],
 ["{[^}", "[   left square bracket", ["PWR-BGT"]],
 ["{^]}", "]   right square bracket", ["PWR*BGT"]],
+["{^[^}", "[   left square bracket (attach both sides)", ["PWR-BG"]],
 ["\\{{^}", "{   left curly bracket", ["TPR-BGT"]],
 ["{^}\\}", "}   right curly bracket", ["TPR*BGT"]],
 ["{^@^}", "@   commercial at (address) sign", ["KWRAT"]],
