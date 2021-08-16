@@ -1,5 +1,7 @@
+### Generate entries from Unicode name
+
+
 <details>
-<summary>Generate entries from Unicode name</summary>
 
 ```python
 import unicodedata
