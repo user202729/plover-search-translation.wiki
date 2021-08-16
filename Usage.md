@@ -56,6 +56,9 @@ Of course it must be valid JSON.
 Then you can use it...
 
 * Type something (such as `alpha`) to filter in the list of entries. At most 20 entries will be displayed.
+
+   The "Description" search box can also be used to search by translation/output.
+
 * Choose "Pick" to select the entry.
 * Press Alt+(P, A, E, D, O, C, B) to select the corresponding field/press the corresponding button, like in a typical window.
 * (Optional) Press Alt+(0-9) to select a row in the table. If there's no currently highlighted row, the first row is selected.
@@ -67,13 +70,18 @@ Then you can use it...
 
    If the window is closed before the edit finishes, no change is made to the dictionary.
 
-* The dictionary can be edited in an external editor as well. Reload the dictionary in Plover with Ctrl+R / [Refresh] button.
-
-   `{plover:set_config}` works too. (see https://github.com/openstenoproject/plover/discussions/1340)
-
 
 ### About dictionary versions
 
 * Dictionary files are always forward-compatible. (which means that dictionaries from older plugin versions can always be used in newer plugin versions)
 * However, the same dictionary version may not be usable with older plugin version.
 * When dictionaries are saved, they're always updated to the newest version.
+
+### Miscellaneous tips
+
+* The dictionary can be edited in an external editor as well. Reload the dictionary in Plover with Ctrl+R / [Refresh] button.
+
+   `{plover:set_config}` works too. (see https://github.com/openstenoproject/plover/discussions/1340)
+
+* For entries that contain `\n`, refer to [New line cannot be entered in output field · Issue #7](https://github.com/user202729/plover-search-translation/issues/7).
+* If you want to make multiple different descriptions for one entry, separate them with `|`. They can be searched by either description.
