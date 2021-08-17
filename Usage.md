@@ -85,4 +85,6 @@ Then you can use it...
 
 * For entries that contain `\n`, refer to [New line cannot be entered in output field · Issue #7](https://github.com/user202729/plover-search-translation/issues/7).
 * If you want to make multiple different descriptions for one entry, separate them with `|`. They can be searched by either description.
-* Some application automatically defocus the text box when it loses focus, in that case, install the plugin [plover_last_translation](https://github.com/nsmarkop/plover_last_translation) and use the macro version to repeat the last translation.
+* Some application automatically defocus the text box when it loses focus, in that case, either
+   * Define a stroke that translates to `{plover:plover_search_translation_resend_last}`, then use it, or
+   * Install the plugin [plover_last_translation](https://github.com/nsmarkop/plover_last_translation) and use the macro version to repeat the last translation (only works if there's no inbetween stroke)
